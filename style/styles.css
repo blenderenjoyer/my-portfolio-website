@@ -1,0 +1,108 @@
+/* Общие стили и сброс */
+* {
+     margin: 0;
+     padding: 0;    
+     box-sizing: border-box; /* Важно для блочной модели */
+}
+
+body {
+     font-family: 'Arial', sans-serif; /* Пример шрифта */
+     line-height: 1.6; /* Межстрочный интервал */    
+     color: #333; /* Цвет текста */    
+     background-color: #f4f4f4; /* Цвет фона страницы */
+}
+
+/* Стили для заголовков */
+h1, h2, h3, h4, h5, h6 {    
+     margin-bottom: 1rem;    
+     color: #2c3e50;
+}
+
+h1 {    
+     font-size: 2.5rem;
+}
+
+h2 {
+     font-size: 2rem;    
+     border-bottom: 2px solid #34db3f;    
+     padding-bottom: 0.5rem;    margin-top: 2rem;
+}
+
+p {    
+    margin-bottom: 1rem;
+}
+
+/* Стили для ссылок */
+a {    
+    color: #34db3f;    
+    text-decoration: none;
+}
+
+a:hover {
+     text-decoration: underline;
+}
+
+/* Стили для списков */
+ul, ol {
+     margin-left: 20px;    
+     margin-bottom: 1rem;
+}
+
+li {
+     margin-bottom: 0.5rem;
+}
+
+/* Стили для изображений */
+img {    
+     max-width: 100%;    
+     height: auto;    
+     display: block; /* Убирает лишний отступ под изображением */    
+     margin-bottom: 1rem;
+}
+
+/*2/1*/
+header {    
+    background: linear-gradient(135deg, #68ea66 0%, #4b78a2 100%); /* Градиентный фон */    
+    color: white;   
+    text-align: center;    
+    padding: 2rem 0;    
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+header h1 {    
+    color: white;    
+    margin-bottom: 0.5rem;
+}
+
+header p {    
+    font-size: 1.2rem;    
+    margin-bottom: 1.5rem;
+}
+
+/*2/2*/
+nav ul {
+    list-style: none;    
+    display: flex; /* Используем Flexbox для горизонтального меню */    
+    justify-content: center; /* Выравнивание по центру */    
+    padding: 0;
+}
+
+nav li {
+    margin: 0 15px;
+}
+
+nav a {    
+    color: white;    
+    text-decoration: none;    
+    font-weight: bold;    
+    padding: 5px 10px;    
+    transition: background-color 0.3s ease, color 0.3s ease;   
+    border-radius: 5px;
+}
+
+nav a:hover {    
+    background-color: rgba(255, 255, 255, 0.2);    
+    color: #e0e0e0;
+}
+
+nav a.active {    background-color: #3498db; /* Пример стиля для активной ссылки */} 

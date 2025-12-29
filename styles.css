@@ -1,0 +1,341 @@
+/*google fonts*/
+@import url('https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400..700&display=swap');
+
+/*google fonts*/
+.pixel-font {
+    font-family: 'Pixelify Sans', sans-serif;
+}
+
+/* Общие стили и сброс */
+* {
+     margin: 0;
+     padding: 0;    
+     box-sizing: border-box; /* Важно для блочной модели */
+}
+
+/* БАЗОВЫЕ СТИЛИ ДЛЯ МОБИЛЬНЫХ УСТРОЙСТВ (Mobile First) */
+
+body {
+     font-family: 'Arial', sans-serif; /* Пример шрифта */
+     line-height: 1.6; /* Межстрочный интервал */    
+     color: #333; /* Цвет текста */    
+     background-color: #f4f4f4; /* Цвет фона страницы */
+}
+
+
+/*5.3.11*/
+.highlight { border: 2px solid blue; padding: 10px; }
+/*5.3.11*/
+
+
+/* Стили для заголовков */
+h1, h2, h3, h4, h5, h6 {    
+     margin-bottom: 1rem;    
+     color: #2c3e50;
+}
+
+h1 {    
+     font-size: 2rem; /* Меньший размер для мобильных */
+}
+
+h2 {
+     font-size: 1.5rem; /* Меньший размер для мобильных */    
+     border-bottom: 2px solid #34db3f;    
+     padding-bottom: 0.5rem;    
+     margin-top: 1.5rem; /* Меньший отступ для мобильных */
+}
+
+p {    
+    margin-bottom: 1rem;
+}
+
+/* Стили для ссылок */
+a {    
+    color: #34db3f;    
+    text-decoration: none;
+}
+
+a:hover {
+     text-decoration: underline;
+}
+
+/* Стили для списков */
+ul, ol {
+     margin-left: 20px;    
+     margin-bottom: 1rem;
+}
+
+li {
+     margin-bottom: 0.5rem;
+}
+
+/* Стили для изображений */
+img {    
+     max-width: 100%;    
+     height: auto;    
+     display: block; /* Убирает лишний отступ под изображением */    
+     margin-bottom: 1rem;
+}
+
+/*2/1*/
+header {    
+    background: linear-gradient(135deg, #68ea66 0%, #4b78a2 100%); /* Градиентный фон */    
+    color: white;   
+    text-align: center;    
+    padding: 1.5rem 0; /* Меньший отступ для мобильных */    
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+header h1 {    
+    color: white;    
+    margin-bottom: 0.5rem;
+}
+
+header p {    
+    font-size: 1rem; /* Меньший размер для мобильных */    
+    margin-bottom: 1.5rem;
+}
+
+/*2/2 - Навигация для мобильных (вертикальная) */
+nav ul {
+    list-style: none;    
+    display: flex; 
+    flex-direction: column; /* Вертикальное меню для мобильных */
+    align-items: center; /* Выравнивание по центру */
+    padding: 10px 0;
+}
+
+nav li {
+    margin: 10px 0; /* Вертикальные отступы для мобильных */
+}
+
+nav a {    
+    color: white;    
+    text-decoration: none;    
+    font-weight: bold;    
+    padding: 5px 10px;    
+    transition: background-color 0.3s ease, color 0.3s ease;   
+    border-radius: 5px;
+}
+
+nav a:hover {    
+    background-color: rgba(255, 255, 255, 0.2);    
+    color: #e0e0e0;
+}
+
+nav a.active {    
+    background-color: #3498db; /* Пример стиля для активной ссылки */
+} 
+
+/*2/3*/
+footer {
+     background-color: #2c3e50;    
+     color: white;    
+     text-align: center;    
+     padding: 1.5rem 0;    
+     margin-top: 2rem; /* Меньший отступ для мобильных */
+}
+
+/*3/1*/
+main {    
+    max-width: 1200px; /* Максимальная ширина контента */    
+    margin: 1rem auto; /* Меньшие отступы для мобильных */    
+    padding: 0 10px; /* Меньшие отступы для мобильных */
+}
+
+section {    
+    background-color: white;    
+    padding: 1rem; /* Меньший отступ для мобильных */    
+    margin-bottom: 1.5rem; /* Меньший отступ для мобильных */    
+    border-radius: 8px;    
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/*3/2*/
+form {    
+    display: flex;    
+    flex-direction: column;    
+    gap: 1rem; /* Отступ между элементами формы */
+}
+
+form label {    
+    font-weight: bold;    
+    margin-top: 0.5rem;
+}
+
+form input[type="text"],
+form input[type="email"],
+form input[type="tel"],
+form input[type="date"],
+form select,form textarea {    
+    width: 100%;    
+    padding: 10px;    
+    border: 1px solid #ddd;    
+    border-radius: 5px;    
+    font-size: 16px; /* Фиксированный размер для мобильных */    
+    box-sizing: border-box; /* Важно для корректной ширины */
+}
+
+form fieldset {    
+    border: 1px solid #eee;    
+    padding: 1rem; /* Меньший отступ для мобильных */    
+    border-radius: 8px;    
+    margin-bottom: 1.5rem;
+}
+
+form legend {    
+    font-size: 1.1em; /* Меньший размер для мобильных */    
+    font-weight: bold;    
+    color: #34495e;    
+    padding: 0 10px;
+}
+
+form button {    
+    background-color: #3498db;    
+    color: white;    
+    padding: 10px 20px;    
+    border: none;    
+    border-radius: 5px;    
+    cursor: pointer;    
+    font-size: 1.1em;    
+    width: 100%; /* Полная ширина для мобильных */
+    margin-bottom: 10px; /* Отступ для мобильных */
+    transition: background-color 0.3s ease;
+}
+
+form button:hover {    
+    background-color: #2980b9;
+}
+
+form input[type="checkbox"],
+form input[type="radio"] 
+{    margin-right: 5px;
+}
+
+/*3/3 - Галерея для мобильных (одна колонка) */
+.image-gallery {    
+     display: grid;    
+     grid-template-columns: 1fr; /* Одна колонка для мобильных */
+     gap: 15px; /* Меньший отступ для мобильных */
+}
+
+.image-gallery figure {    
+    background-color: #fff;    
+    border: 1px solid #ddd;    
+    border-radius: 8px;    
+    overflow: hidden;    
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);    
+    text-align: center;    
+    padding-bottom: 15px;
+}
+    
+.image-gallery img {    
+    width: 100%;    
+    height: auto; /* Автоматическая высота для мобильных */    
+    object-fit: cover; /* Обрезка изображения для заполнения */    
+    border-bottom: 1px solid #eee;    
+    margin-bottom: 10px;
+}
+
+.image-gallery figcaption {    
+    font-size: 0.9em;    
+    color: #555;    
+    padding: 0 10px;
+}
+
+/*4/2/4*/
+/* Стили для планшетов (ширина экрана 768px и больше) */
+@media (min-width: 768px) {
+    /* Навигация для планшетов и десктопов */
+    nav ul {
+        flex-direction: row; /* Горизонтальное меню */
+        justify-content: center;
+        padding: 0;
+    }
+    
+    nav li {
+        margin: 0 15px;
+    }
+    
+    /* Шапка для планшетов и десктопов */
+    header {
+        padding: 2rem 0;
+    }
+    
+    header h1 {
+        font-size: 2.2rem;
+    }
+    
+    header p {
+        font-size: 1.2rem;
+    }
+    
+    /* Основной контент для планшетов и десктопов */
+    main {
+        margin: 1.5rem auto;
+        padding: 0 15px;
+    }
+    
+    section {
+        padding: 1.5rem;
+        margin-bottom: 2rem;
+    }
+    
+    /* Заголовки для планшетов и десктопов */
+    h1 {
+        font-size: 2.2rem;
+    }
+    
+    h2 {
+        font-size: 1.8rem;
+        margin-top: 2rem;
+    }
+    
+    /* Формы для планшетов и десктопов */
+    form fieldset {
+        padding: 1.5rem;
+    }
+    
+    form legend {
+        font-size: 1.3em;
+    }
+    
+    form button {
+        width: auto;
+        margin-bottom: 0;
+    }
+    
+    /* Галерея для планшетов */
+    .image-gallery {
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 20px;
+    }
+    
+    .image-gallery img {
+        height: 200px; /* Фиксированная высота для планшетов и десктопов */
+    }
+    
+    /* Футер для планшетов и десктопов */
+    footer {
+        margin-top: 3rem;
+    }
+}
+
+/*4/2/5*/
+/* Стили для десктопов (ширина экрана 1024px и больше) */
+@media (min-width: 1024px) {
+    h1 {
+        font-size: 2.5rem;
+    }
+    
+    h2 {
+        font-size: 2rem;
+    }
+    
+    /* Галерея для десктопов */
+    .image-gallery {
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    }
+}
+
+/*4/4/4*/

@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <!-- css -->
+    <link rel="stylesheet" href="styles.css">
+    <!-- css -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакты</title>
+</head>
+<body>
+    <header>
+        <h1>Кашпурова Анна</h1>
+        <p>Начинающий веб-разработчик</p>
+        <nav>
+            <ul>
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="about.html">Обо мне</a></li>
+                <li><a href="portfolio.html">Портфолио</a></li>
+                <li><a href="contact.html">Контакты</a></li>
+                <li><a href="gallery.html">Галерея</a></li>
+            </ul>
+        </nav>   
+    </header>
+    
+    <main>
+        <section>
+            <h2>Контакты</h2>
+            <ul>
+                <li>телефон +7 999 999 99 99 </li>
+                <li>адрес Ул. Котогусеницы дом 5 кв. 1</li>
+                <li>email asfsdagfda@mail.ru</li>
+            </ul>            
+        </section>       
+       
+        <section>
+            <h2>Свяжитесь со мной</h2>
+            <form id="contact-form" >       
+                <fieldset>
+                    <legend>Личная информация</legend>
+                    <label for="firstName">Имя:</label>
+                    <input type="text" id="firstName" name="firstName" required>
+
+                    <label for="lastName">Фамилия:</label>
+                    <input type="text" id="lastName" name="lastName" required>
+
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+
+                    <label for="phone">Телефон:</label>
+                    <input type="tel" id="phone" name="phone" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}" placeholder="Формат: 123-456-7890">
+
+                    <label for="birthDate">Дата рождения:</label>
+                    <input type="date" id="birthDate" name="birthDate">
+                </fieldset>
+
+                <fieldset>
+                    <legend>Дополнительная информация</legend>
+                    <label for="gender">Пол:</label>
+                    <select id="gender" name="gender">
+                        <option value="">Выберите пол</option>
+                        <option value="male">Мужской</option>
+                        <option value="female">Женский</option>
+                        <option value="other">Другой</option>
+                    </select>
+                
+                <p>Интересы:</p>
+                <input type="checkbox" id="web" name="interests" value="web">
+                <label for="web">Веб-разработка</label><br>
+
+                <input type="checkbox" id="design" name="interests" value="design">
+                <label for="design">Дизайн</label><br>
+
+                <input type="checkbox" id="programming" name="interests" value="programming">
+                <label for="programming">Программирование</label><br>
+
+                <p>Опыт работы:</p>
+                <input type="radio" id="beginner" name="experience" value="beginner">
+                <label for="beginner">Начинающий</label><br>
+
+                <input type="radio" id="intermediate" name="experience" value="intermediate">
+                <label for="intermediate">Средний уровень</label><br>
+
+                <input type="radio" id="advanced" name="experience" value="advanced">
+                <label for="advanced">Продвинутый</label><br>
+
+                <label for="bio">О себе:</label>
+                <textarea id="bio" name="bio" rows="4" cols="50" placeholder="Расскажите немного о себе..."></textarea>
+                </fieldset>
+                <input type="checkbox" id="agree" name="agree" required>
+                <label for="agree">Я согласен с условиями использования</label>
+
+                <button type="submit">Отправить</button>
+                <button type="reset">Очистить форму</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Анна Кашпурова. Все права защищены.</p>
+    </footer>
+    
+    <script src="js/script.js"></script>
+</body>
+</html>

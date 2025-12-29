@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <!-- google fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400..700&display=swap" rel="stylesheet">
+    <!-- google fonts -->
+    <!-- css -->
+    <link rel="stylesheet" href="styles.css">
+    <!-- css -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Кашпурова Анна - Веб-разработчик</title>  
+     <style>
+        .pixel-font { 
+            color: rgb(19, 205, 10);
+            font-family: 'Pixelify Sans', sans-serif;
+            line-height: 1.3em; 
+        }
+    </style> 
+</head>
+<body>
+    <header>
+        <h1 id="main-title">Кашпурова Анна</h1>
+        <p id="intro-paragraph">Начинающий веб-разработчик</p>
+        <nav>
+            <ul>
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="about.html">Обо мне</a></li>
+                <li><a href="portfolio.html">Портфолио</a></li>
+                <li><a href="contact.html">Контакты</a></li>
+                <li><a href="gallery.html">Галерея</a></li>
+            </ul>
+        </nav>   
+    </header>
+
+    <!-- google fonts -->
+    <!-- На страницах где нужен шрифт 
+    <h2 class="pixel-font">Заголовок с пиксельным шрифтом</h2>
+     На страницах где НЕ нужен шрифт 
+    <h2>Обычный заголовок</h2>-->
+
+    <main>
+       <section>
+            <h2 class="pixel-font">Добро пожаловать!</h2>  <!-- google fonts -->
+            <p>Меня зовут Аня, и я изучаю веб-разработку. 
+            На этом сайте вы можете узнать больше обо мне и моих проектах.</p>
+            <img src="photos/me.jpg" alt="Фото автора" width="30%" >        
+       </section>
+
+        <section>
+            <h2>Мои навыки</h2>
+            <ul>
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>JavaScript (изучаю)</li>
+                <li>Адаптивный дизайн</li>
+            </ul>            
+        </section>       
+    </main>  
+    
+    <footer>
+        <p>&copy; 2025 Анна Кашпурова. Все права защищены.</p>
+    </footer>
+
+     <!--  5.4.13 -->
+     <button id="my-button">Нажми меня!</button>
+     
+     <!--  5.4.15 -->
+    <input type="text" id="my-input" placeholder="Введите что-нибудь">
+    <p id="input-display"></p>
+    
+    <script src="js/script.js"></script> 
+        
+</body>
+</html>
